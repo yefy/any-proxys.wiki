@@ -3,14 +3,14 @@
 
 # 编译运行anyproxy
 cd $HOME  
-git clone https://github.com/yefy/any-proxy.git  
-cd any-proxy  
+git clone https://github.com/yefy/any-proxys.git
+cd any-proxys  
 cargo build --release --bin anyproxy  
-cp target/release/anyproxy ./anyproxy/examples/  
-cd ./anyproxy/examples/  
+cp target/release/anyproxy ./any-proxy/anyproxy/examples/  
+cd ./any-proxy/anyproxy/examples/  
 ./anyproxy  
 
-(如果是使用CLion打开项目，Working directory 选择./anyproxy/examples/)    
+(如果是使用CLion打开项目，Working directory 选择./any-proxy/anyproxy/examples/)    
 # 测试
 [port与domain模式配置](https://github.com/yefy/any-proxy/wiki/port%E4%B8%8Edomain%E6%A8%A1%E5%BC%8F%E9%85%8D%E7%BD%AE)  
 
