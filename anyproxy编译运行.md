@@ -3,7 +3,7 @@
 
 # 编译运行anyproxy
 cd $HOME  
-git clone https://github.com/yefy/any-proxys.git
+git clone https://github.com/yefy/any-proxys.git  
 cd any-proxys  
 cargo build --release --bin anyproxy  
 cp target/release/anyproxy ./any-proxy/anyproxy/examples/  
